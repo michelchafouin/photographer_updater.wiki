@@ -1,2 +1,3 @@
-[[Exposure|exposure]]
-[[White Balance|whitebalance]]
+* [[Exposure|exposure]]
+* [[Resolution|resolution]]
+* [[White Balance|whitebalance]]
