@@ -1,2 +1,2 @@
-Exposure
-White Balance
+[[Exposure|exposure]]
+[[White Balance|whitebalance]]
